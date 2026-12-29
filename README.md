@@ -15,7 +15,7 @@ I am an informatics engineering student focusing on front-end development, with 
 ## 📫 Hubungi Saya
 Saya terbuka untuk proyek freelance dan kolaborasi. Silakan hubungi saya lewat:
 
-[![Website](https://img.shields.io/badge/Website-%23000000.svg?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-web-hafizh.vercel.app/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhfizz89@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6281584266490)
+[![My Website](https://img.shields.io/badge/Website-%23000000.svg?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-web-hafizh.vercel.app/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhfizz89@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6281584266490)
 
 # 📊 GitHub Stats:
 ![](https://github-stats-extended.vercel.app/api?username=hafizhcom&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
